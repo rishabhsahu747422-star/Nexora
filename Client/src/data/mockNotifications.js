@@ -37,17 +37,4 @@ export const MOCK_NOTIFICATIONS = [
       "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=150&auto=format&fit=crop&q=80",
     meta: { requestId: "req_chloe" },
   },
-
-  {
-    id: "notif_5",
-    type: "system",
-    title: "Nexora Core v2.4 Active",
-    message:
-      "Ultra-low latency audio codecs and zero-latency state sync are now running on all nodes.",
-    timestamp: "2 days ago",
-    read: true,
-    link: "/app/settings",
-    avatar: null,
-    meta: {},
-  },
 ];
