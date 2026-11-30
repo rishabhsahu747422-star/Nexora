@@ -37,18 +37,7 @@ export const MOCK_NOTIFICATIONS = [
       "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=150&auto=format&fit=crop&q=80",
     meta: { requestId: "req_chloe" },
   },
-  {
-    id: "notif_4",
-    type: "invite",
-    title: "Community Invite",
-    message: 'You were invited to join "Echo Soundworks" by Kai Thorne.',
-    timestamp: "Yesterday",
-    read: true,
-    link: "/app/server/srv_echo/channel/chn_ec_gen",
-    avatar:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&auto=format&fit=crop&q=80",
-    meta: { serverId: "srv_echo" },
-  },
+
   {
     id: "notif_5",
     type: "system",
