@@ -54,17 +54,6 @@ export const MOCK_FRIENDS = [
     customStatus: "Debugging distributed lock manager 🛑",
     mutualServersCount: 2,
   },
-  {
-    id: "rishi_pandit",
-    userId: "panditji",
-    name: "Rishi Pandit",
-    username: "pandit_rishi",
-    avatar:
-      "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=150&auto=format&fit=crop&q=80",
-    status: "offline",
-    customStatus: "Away from keyboard",
-    mutualServersCount: 1,
-  },
 ];
 
 export const MOCK_FRIEND_REQUESTS = [
