@@ -140,20 +140,6 @@ export const MOCK_USERS = [
     mutualServers: ["srv_vanguard"],
   },
   {
-    id: "usr_chloe",
-    name: "Chloe Monet",
-    username: "chloe_m",
-    email: "chloe@echosound.fm",
-    avatar:
-      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=150&auto=format&fit=crop&q=80",
-    status: "idle",
-    customStatus: "Mastering the soundtrack vinyl 🎵",
-    bio: "Mastering engineer and analog audio purist. Tape saturation and vacuum tube amps.",
-    roles: ["Producer"],
-    joinedDate: "Joined March 2024",
-    mutualServers: ["srv_echo"],
-  },
-  {
     id: "usr_liam",
     name: "Liam Sterling",
     username: "liam_sterling",
