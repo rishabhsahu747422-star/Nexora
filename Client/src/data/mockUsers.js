@@ -66,22 +66,6 @@ export const MOCK_USERS = [
     mutualServers: ["srv_echo", "srv_cybersphere"],
   },
   {
-    id: "usr_anya",
-    name: "Anya Sharma",
-    username: "anyasharma",
-    email: "anya@quantumcore.dev",
-    avatar:
-      "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
-    banner:
-      "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=800&auto=format&fit=crop&q=80",
-    status: "dnd",
-    customStatus: "Debugging distributed lock manager 🛑",
-    bio: "Distributed systems infrastructure engineer. High-throughput queues and lock-free concurrency algorithms.",
-    roles: ["Infrastructure Lead", "Admin"],
-    joinedDate: "Joined December 2023",
-    mutualServers: ["srv_quantum", "srv_synthetix"],
-  },
-  {
     id: "usr_devon",
     name: "Nasir Khan",
     username: "nasir_123",
