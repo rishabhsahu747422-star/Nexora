@@ -83,27 +83,4 @@ export const MOCK_SERVERS = [
     ],
     members: ["usr_me", "usr_sora", "usr_nathan", "usr_tara"],
   },
-  {
-    id: "srv_echo",
-    name: "Echo Soundworks",
-    tag: "ECHO",
-    description:
-      "Spatial audio engineering, modular synthesizers, ambient acoustic spaces, and masterings.",
-    icon: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150&auto=format&fit=crop&q=80",
-    banner:
-      "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&auto=format&fit=crop&q=80",
-    category: "Music & Audio",
-    ownerId: "usr_kai",
-    memberCount: 650,
-    onlineCount: 175,
-    defaultChannelId: "chn_ec_gen",
-    inviteCode: "nx-echo-sound",
-    roles: [
-      { id: "role_soundlead", name: "Sound Architect", color: "#00F0FF" },
-      { id: "role_master", name: "Mastering Engineer", color: "#10B981" },
-      { id: "role_composer", name: "Composer", color: "#8B5CF6" },
-      { id: "role_member", name: "Listener", color: "#94A3B8" },
-    ],
-    members: ["usr_me", "usr_kai", "usr_chloe", "usr_marcus"],
-  },
 ];
