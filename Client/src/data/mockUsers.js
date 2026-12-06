@@ -34,22 +34,6 @@ export const MOCK_USERS = [
     mutualServers: ["srv_synthetix", "srv_quantum"],
   },
   {
-    id: "punit_sahu",
-    name: "Punit Sahu",
-    username: "punit_123",
-    email: "marcus@cybersphere.games",
-    avatar:
-      "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
-    banner:
-      "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop&q=80",
-    status: "online",
-    customStatus: "Compiling Unreal 5.4 shaders...",
-    bio: "Technical Director @ CyberSphere. Game physics, procedural terrain generation and Vulkan rendering.",
-    roles: ["Studio Director", "Engine Dev"],
-    joinedDate: "Joined February 2024",
-    mutualServers: ["srv_cybersphere"],
-  },
-  {
     id: "somvi_bhairam",
     name: "Somvi Bhairam",
     username: "Somvi_123",
