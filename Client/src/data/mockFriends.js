@@ -68,15 +68,4 @@ export const MOCK_FRIEND_REQUESTS = [
     mutualServersCount: 1,
     time: "2 hours ago",
   },
-  {
-    id: "shreyansh_dubey",
-    userId: "dubeyji",
-    name: "Shreyansh Dubey",
-    username: "shrey_123",
-    avatar:
-      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?w=150&auto=format&fit=crop&q=80",
-    type: "outgoing",
-    mutualServersCount: 2,
-    time: "Yesterday",
-  },
 ];

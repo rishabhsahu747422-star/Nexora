@@ -209,15 +209,4 @@ export const MOCK_CHANNELS = [
     unread: false,
     createdAt: "2023-12-20T12:00:00Z",
   },
-  {
-    id: "chn_qt_voice",
-    serverId: "srv_quantum",
-    name: "War Room Audio",
-    type: "voice",
-    topic: "Critical incident triage and live debugging audio bridge.",
-    category: "Nexus Audio",
-    isPrivate: false,
-    activeParticipants: ["usr_anya", "usr_sophia", "usr_devon"],
-    createdAt: "2023-12-22T14:00:00Z",
-  },
 ];
