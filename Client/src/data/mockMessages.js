@@ -127,33 +127,33 @@ export const MOCK_MESSAGES = {
   ],
 
   // Research Dispatches in Synthetix
-  chn_syn_dispatch: [
-    {
-      id: "msg_syn_ann_1",
-      channelId: "chn_syn_dispatch",
-      authorId: "usr_elena",
-      authorName: "Dr. Elena Rostova",
-      authorAvatar:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
-      authorRole: "Founding Scientist",
-      authorRoleColor: "#00F0FF",
-      content:
-        "📢 [DISPATCH 089] Synthetix Swarm v4.2 weights and benchmark datasets have been officially released to community partners. Review the whitepaper and cryptographic validation hashes.",
-      createdAt: "2024-05-17T14:00:00Z",
-      isEdited: false,
-      isPinned: true,
-      reactions: [
-        {
-          emoji: "🎉",
-          count: 18,
-          users: ["usr_me", "usr_liam", "usr_alex", "usr_maya", "usr_anya"],
-        },
-        { emoji: "🚀", count: 12, users: ["usr_me", "usr_devon"] },
-      ],
-      replyTo: null,
-      attachments: [],
-    },
-  ],
+  // chn_syn_dispatch: [
+  //   {
+  //     id: "msg_syn_ann_1",
+  //     channelId: "chn_syn_dispatch",
+  //     authorId: "usr_elena",
+  //     authorName: "Dr. Elena Rostova",
+  //     authorAvatar:
+  //       "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
+  //     authorRole: "Founding Scientist",
+  //     authorRoleColor: "#00F0FF",
+  //     content:
+  //       "📢 [DISPATCH 089] Synthetix Swarm v4.2 weights and benchmark datasets have been officially released to community partners. Review the whitepaper and cryptographic validation hashes.",
+  //     createdAt: "2024-05-17T14:00:00Z",
+  //     isEdited: false,
+  //     isPinned: true,
+  //     reactions: [
+  //       {
+  //         emoji: "🎉",
+  //         count: 18,
+  //         users: ["usr_me", "usr_liam", "usr_alex", "usr_maya", "usr_anya"],
+  //       },
+  //       { emoji: "🚀", count: 12, users: ["usr_me", "usr_devon"] },
+  //     ],
+  //     replyTo: null,
+  //     attachments: [],
+  //   },
+  // ],
 
   // CyberSphere Studio Lounge
   chn_cs_gen: [
