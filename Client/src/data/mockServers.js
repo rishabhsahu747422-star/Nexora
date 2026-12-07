@@ -60,27 +60,4 @@ export const MOCK_SERVERS = [
       "usr_alex",
     ],
   },
-  {
-    id: "srv_vanguard",
-    name: "Vanguard Web3 Protocol",
-    tag: "VNGRD",
-    description:
-      "Decentralized state verification, zero-knowledge proofs, and cryptographic governance.",
-    icon: "https://images.unsplash.com/photo-1639762681485-074b7f938ba0?w=150&auto=format&fit=crop&q=80",
-    banner:
-      "https://images.unsplash.com/photo-1644088379091-d574269d422f?w=800&auto=format&fit=crop&q=80",
-    category: "Crypto & Infrastructure",
-    ownerId: "usr_sora",
-    memberCount: 2310,
-    onlineCount: 680,
-    defaultChannelId: "chn_vn_gen",
-    inviteCode: "nx-vanguard-dao",
-    roles: [
-      { id: "role_core", name: "Protocol Core", color: "#00F0FF" },
-      { id: "role_auditor", name: "Security Auditor", color: "#EF4444" },
-      { id: "role_governance", name: "DAO Delegate", color: "#A855F7" },
-      { id: "role_member", name: "Validator", color: "#94A3B8" },
-    ],
-    members: ["usr_me", "usr_sora", "usr_nathan", "usr_tara"],
-  },
 ];
