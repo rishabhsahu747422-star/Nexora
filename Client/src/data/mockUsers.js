@@ -122,20 +122,6 @@ export const MOCK_USERS = [
     mutualServers: ["srv_synthetix"],
   },
   {
-    id: "usr_zack",
-    name: "Zack Walker",
-    username: "zack_w",
-    email: "zack@cybersphere.games",
-    avatar:
-      "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=150&auto=format&fit=crop&q=80",
-    status: "offline",
-    customStatus: "",
-    bio: "3D Animator & rigger. Keyframing procedural combat sequences.",
-    roles: ["Animator"],
-    joinedDate: "Joined January 2024",
-    mutualServers: ["srv_cybersphere"],
-  },
-  {
     id: "usr_sophia",
     name: "Sophia Patel",
     username: "sophia_p",
