@@ -163,18 +163,4 @@ export const MOCK_USERS = [
     joinedDate: "Joined March 2024",
     mutualServers: ["srv_vanguard"],
   },
-  {
-    id: "usr_oscar",
-    name: "Oscar Ruiz",
-    username: "oscar_dev",
-    email: "oscar@nexora.io",
-    avatar:
-      "https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?w=150&auto=format&fit=crop&q=80",
-    status: "offline",
-    customStatus: "Reading paper: FlashAttention-3",
-    bio: "Kernel hacker and compiler optimization nerd.",
-    roles: ["Contributor"],
-    joinedDate: "Joined May 2024",
-    mutualServers: ["srv_quantum", "srv_synthetix"],
-  },
 ];
