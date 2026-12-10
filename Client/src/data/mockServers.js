@@ -30,34 +30,4 @@ export const MOCK_SERVERS = [
       "usr_oscar",
     ],
   },
-  {
-    id: "srv_cybersphere",
-    name: "CyberSphere Studio",
-    tag: "CYBER",
-    description:
-      "Real-time 3D simulation, Unreal Engine 5 tooling, procedural worlds, and shader tech.",
-    icon: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=150&auto=format&fit=crop&q=80",
-    banner:
-      "https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800&auto=format&fit=crop&q=80",
-    category: "Gaming & 3D",
-    ownerId: "usr_marcus",
-    memberCount: 890,
-    onlineCount: 245,
-    defaultChannelId: "chn_cs_gen",
-    inviteCode: "nx-cybersphere",
-    roles: [
-      { id: "role_director", name: "Studio Director", color: "#F59E0B" },
-      { id: "role_engine", name: "Engine Architect", color: "#00F0FF" },
-      { id: "role_artist", name: "Technical Artist", color: "#EC4899" },
-      { id: "role_member", name: "Playtester", color: "#94A3B8" },
-    ],
-    members: [
-      "usr_me",
-      "usr_marcus",
-      "usr_zack",
-      "usr_kai",
-      "usr_maya",
-      "usr_alex",
-    ],
-  },
 ];
