@@ -149,18 +149,4 @@ export const MOCK_USERS = [
     joinedDate: "Joined March 2024",
     mutualServers: ["srv_synthetix", "srv_cybersphere"],
   },
-  {
-    id: "usr_tara",
-    name: "Tara Jensen",
-    username: "tara_j",
-    email: "tara@vanguard.xyz",
-    avatar:
-      "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&auto=format&fit=crop&q=80",
-    status: "idle",
-    customStatus: "In governance voting call",
-    bio: "DAO operations & treasury management strategist.",
-    roles: ["Community Lead"],
-    joinedDate: "Joined March 2024",
-    mutualServers: ["srv_vanguard"],
-  },
 ];
