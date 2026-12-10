@@ -98,32 +98,6 @@ export const MOCK_MESSAGES = {
       replyTo: null,
       attachments: [],
     },
-    {
-      id: "msg_syn_05",
-      channelId: "chn_syn_gen",
-      authorId: "usr_maya",
-      authorName: "Maya Lin",
-      authorAvatar:
-        "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80",
-      authorRole: "Design Lead",
-      authorRoleColor: "#EC4899",
-      content:
-        "I already prepared the telemetry widgets for the agent dashboard! Dropping the specs PDF right here:",
-      createdAt: "2024-05-18T09:42:00Z",
-      isEdited: false,
-      isPinned: false,
-      reactions: [{ emoji: "✨", count: 3, users: ["usr_me", "usr_elena"] }],
-      replyTo: null,
-      attachments: [
-        {
-          id: "att_syn_doc",
-          name: "Agent_Telemetry_UI_Specs_v2.pdf",
-          type: "document",
-          size: "4.8 MB",
-          ext: "PDF",
-        },
-      ],
-    },
   ],
 
   // Research Dispatches in Synthetix
