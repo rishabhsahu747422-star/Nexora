@@ -187,15 +187,4 @@ export const MOCK_CHANNELS = [
     unread: false,
     createdAt: "2023-12-15T08:00:00Z",
   },
-  {
-    id: "chn_qt_perf",
-    serverId: "srv_quantum",
-    name: "benchmarks-and-profiling",
-    type: "text",
-    topic: "Flamegraphs, cache-miss optimizations, and SIMD vectors.",
-    category: "Transmissions",
-    isPrivate: false,
-    unread: true,
-    createdAt: "2023-12-18T10:30:00Z",
-  },
 ];
