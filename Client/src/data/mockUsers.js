@@ -135,18 +135,4 @@ export const MOCK_USERS = [
     joinedDate: "Joined February 2024",
     mutualServers: ["srv_quantum"],
   },
-  {
-    id: "usr_alex",
-    name: "Alex Rivera",
-    username: "alex_rivera",
-    email: "alex@nexora.io",
-    avatar:
-      "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80",
-    status: "online",
-    customStatus: "Shipping the new community deck 📦",
-    bio: "Fullstack frontend craftsperson and open-source enthusiast.",
-    roles: ["Frontend Craftsman"],
-    joinedDate: "Joined March 2024",
-    mutualServers: ["srv_synthetix", "srv_cybersphere"],
-  },
 ];
