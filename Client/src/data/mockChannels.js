@@ -198,15 +198,4 @@ export const MOCK_CHANNELS = [
     unread: true,
     createdAt: "2023-12-18T10:30:00Z",
   },
-  {
-    id: "chn_qt_dispatch",
-    serverId: "srv_quantum",
-    name: "incident-postmortems",
-    type: "announcement",
-    topic: "Technical deep-dives on outages, deadlocks, and reliability fixes.",
-    category: "Broadcasting",
-    isPrivate: false,
-    unread: false,
-    createdAt: "2023-12-20T12:00:00Z",
-  },
 ];
