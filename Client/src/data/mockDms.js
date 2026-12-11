@@ -82,20 +82,5 @@ export const MOCK_DM_MESSAGES = {
       replyTo: null,
       attachments: [],
     },
-    {
-      id: "dm_msg_3",
-      channelId: "dm_elena",
-      authorId: "usr_elena",
-      authorName: "Dr. Elena Rostova",
-      authorAvatar:
-        "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80",
-      content: "Let us sync on the agent coordination architecture at 2 PM.",
-      createdAt: "2024-05-18T10:45:00Z",
-      isEdited: false,
-      isPinned: false,
-      reactions: [],
-      replyTo: null,
-      attachments: [],
-    },
   ],
 };
